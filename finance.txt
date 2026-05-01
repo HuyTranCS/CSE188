@@ -1,0 +1,100 @@
+What is finance?|The management of money, investments, and other financial instruments.
+What is a budget?|A plan for tracking income and expenses over a period of time.
+What is income?|Money received from work, business, or investments.
+What is an expense?|Money spent on goods, services, or obligations.
+What is savings?|Money set aside for future use instead of spending it.
+What is an asset?|Something valuable that a person or company owns.
+What is a liability?|A debt or financial obligation owed to another party.
+What is net worth?|The value of assets minus liabilities.
+What is a bank account?|An account at a bank used to store and manage money.
+What is a checking account?|A bank account used for daily transactions and payments.
+What is a savings account?|A bank account that earns interest on deposited money.
+What is interest?|The cost of borrowing money or the reward for saving it.
+What is simple interest?|Interest calculated only on the original principal amount.
+What is compound interest?|Interest calculated on both the principal and accumulated interest.
+What is principal?|The original amount of money invested or borrowed.
+What is inflation?|The general rise in prices over time, reducing purchasing power.
+What is deflation?|A general decrease in prices over time.
+What is a loan?|Money borrowed that must be repaid with interest.
+What is a mortgage?|A loan used to purchase real estate.
+What is a credit card?|A card that allows users to borrow money for purchases.
+What is a debit card?|A card that deducts money directly from a bank account.
+What is credit score?|A number representing a person’s creditworthiness.
+What is debt?|Money owed to another person or institution.
+What is bad debt?|Debt used for non-essential spending that does not create value.
+What is good debt?|Debt used for investments like education or a home.
+What is an emergency fund?|Savings reserved for unexpected expenses.
+What is investing?|Using money to buy assets expected to grow in value.
+What is a stock?|A share of ownership in a company.
+What is a bond?|A loan made by an investor to a government or company.
+What is a dividend?|A payment made by a company to its shareholders.
+What is a mutual fund?|A pool of money from many investors used to buy securities.
+What is an ETF?|An exchange-traded fund that trades like a stock.
+What is a portfolio?|A collection of financial investments.
+What is diversification?|Spreading investments to reduce risk.
+What is risk in finance?|The possibility of losing money on an investment.
+What is return?|The profit or loss from an investment.
+What is capital gain?|Profit from selling an asset for more than its purchase price.
+What is capital loss?|Loss from selling an asset for less than its purchase price.
+What is liquidity?|How quickly an asset can be converted into cash.
+What is cash flow?|The movement of money in and out of a business or person’s finances.
+What is profit?|The amount left after expenses are subtracted from income.
+What is revenue?|Total income generated from business operations.
+What is gross profit?|Revenue minus the cost of goods sold.
+What is net profit?|Profit remaining after all expenses and taxes.
+What is tax?|A mandatory financial charge imposed by the government.
+What is income tax?|Tax charged on earnings from work or investments.
+What is sales tax?|Tax added to the purchase price of goods and services.
+What is property tax?|Tax paid on owned real estate or property.
+What is tax deduction?|An expense that reduces taxable income.
+What is tax refund?|Money returned when too much tax has been paid.
+What is insurance?|Protection against financial loss through a contract.
+What is health insurance?|Insurance covering medical expenses.
+What is life insurance?|Insurance providing payment after the insured person dies.
+What is premium in insurance?|The amount paid regularly for insurance coverage.
+What is deductible?|The amount paid before insurance starts covering costs.
+What is retirement fund?|Money saved and invested for retirement years.
+What is pension?|Regular payments received after retirement.
+What is 401(k)?|A retirement savings plan offered by employers in the United States.
+What is IRA?|An Individual Retirement Account for retirement savings.
+What is annuity?|A financial product providing regular payments over time.
+What is bankruptcy?|A legal process for dealing with inability to repay debts.
+What is bankruptcy protection?|Legal protection from creditors during bankruptcy proceedings.
+What is bankruptcy discharge?|The release from personal liability for certain debts.
+What is a financial statement?|A report showing financial performance and position.
+What is a balance sheet?|A statement of assets, liabilities, and equity.
+What is an income statement?|A report showing revenues and expenses over a period.
+What is a cash flow statement?|A report showing cash entering and leaving a business.
+What is equity?|Ownership value after liabilities are subtracted from assets.
+What is shareholder equity?|The owners’ claim after debts are paid.
+What is leverage?|Using borrowed money to increase investment potential.
+What is margin trading?|Borrowing money from a broker to buy securities.
+What is bankruptcy risk?|The chance that a person or company cannot repay debts.
+What is a bull market?|A market condition where prices are rising.
+What is a bear market?|A market condition where prices are falling.
+What is recession?|A period of declining economic activity.
+What is depression in economics?|A severe and prolonged economic downturn.
+What is GDP?|Gross Domestic Product, the total value of goods and services produced.
+What is unemployment rate?|The percentage of people without jobs who are seeking work.
+What is exchange rate?|The value of one currency compared to another.
+What is foreign exchange?|The trading of one currency for another.
+What is cryptocurrency?|Digital currency secured by cryptography.
+What is Bitcoin?|A popular decentralized cryptocurrency.
+What is blockchain?|A digital ledger used to record transactions securely.
+What is fintech?|Technology used to improve financial services.
+What is mobile banking?|Managing bank accounts using a smartphone or tablet.
+What is online banking?|Accessing banking services through the internet.
+What is overdraft?|Spending more money than is available in a bank account.
+What is NSF fee?|A fee charged for insufficient funds in an account.
+What is direct deposit?|Electronic transfer of money directly into a bank account.
+What is wire transfer?|Electronic transfer of money between banks.
+What is invoice?|A bill requesting payment for goods or services.
+What is receipt?|Proof of payment for a transaction.
+What is payroll?|The process of paying employees.
+What is commission?|Payment based on a percentage of sales made.
+What is salary?|Fixed regular payment for employment.
+What is hourly wage?|Payment based on hours worked.
+What is passive income?|Income earned with little ongoing effort.
+What is active income?|Income earned directly from working.
+What is financial independence?|Having enough income from assets to cover living expenses.
+What is bankruptcy trustee?|A person who manages the bankruptcy process.

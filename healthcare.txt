@@ -1,0 +1,100 @@
+What is the largest organ in the human body?|The skin.
+What is the primary function of red blood cells?|To carry oxygen from the lungs to the rest of the body.
+Which organ is responsible for filtering blood and producing urine?|The kidneys.
+What is the normal resting heart rate for adults?|Between 60 and 100 beats per minute.
+What bone protects the brain?|The cranium (skull).
+Where does most digestion and nutrient absorption take place?|The small intestine.
+What is the strongest muscle in the human body based on its weight?|The masseter (jaw muscle).
+What type of blood vessels carry blood away from the heart?|Arteries.
+What is the main function of the respiratory system?|To facilitate the exchange of oxygen and carbon dioxide.
+Which gland is known as the "master gland" of the endocrine system?|The pituitary gland.
+What is hypertension?|Chronically high blood pressure.
+What condition is characterized by high blood sugar levels due to insulin problems?|Diabetes mellitus.
+What is a myocardial infarction?|A heart attack, occurring when blood flow to the heart muscle is blocked.
+What is the most common form of dementia?|Alzheimer's disease.
+What virus causes COVID-19?|SARS-CoV-2.
+What is an autoimmune disease?|A condition where the immune system mistakenly attacks the body's own tissues.
+What is anemia?|A condition in which you lack enough healthy red blood cells to carry adequate oxygen to your body's tissues.
+What characterizes asthma?|Inflammation and narrowing of the airways, making breathing difficult.
+What is osteoporosis?|A bone disease that occurs when the body loses too much bone, makes too little bone, or both, causing bones to become weak and brittle.
+What is the medical term for a stroke?|Cerebrovascular accident (CVA).
+What is the purpose of a vaccine?|To stimulate the immune system to recognize and destroy specific pathogens, providing immunity.
+What is herd immunity?|When a large portion of a community becomes immune to a disease, making the spread of disease from person to person unlikely.
+Why are annual physical exams important?|They help detect health issues early before they become severe.
+What is a colonoscopy used to screen for?|Colorectal cancer and precancerous polyps.
+What is the recommended frequency for dental checkups?|Generally, every six months.
+What is the BMI (Body Mass Index) used for?|It is a screening tool used to identify potential weight problems for adults.
+At what age is a baseline mammogram typically recommended for women?|Generally at age 40, though guidelines can vary based on risk factors.
+What is epidemiology?|The study of how often diseases occur in different groups of people and why.
+What is the CDC?|The Centers for Disease Control and Prevention, the national public health agency of the United States.
+What is contact tracing?|The process of identifying people who may have come into contact with an infected person to prevent further transmission.
+What are macronutrients?|Nutrients the body needs in large amounts: carbohydrates, proteins, and fats.
+What is the primary function of protein in the body?|To build and repair tissues, including muscle.
+Which vitamin is synthesized by the skin when exposed to sunlight?|Vitamin D.
+What is the difference between simple and complex carbohydrates?|Simple carbs digest quickly and spike blood sugar; complex carbs digest slower and provide sustained energy.
+Why is dietary fiber important?|It aids in digestion, helps maintain healthy cholesterol levels, and regulates blood sugar.
+What is dehydration?|A condition that occurs when you use or lose more fluid than you take in.
+Which mineral is crucial for bone health?|Calcium.
+What are trans fats?|Artificial fats created during food processing that raise bad cholesterol and lower good cholesterol.
+What is the recommended daily water intake?|It varies, but a common guideline is about 8 cups (64 ounces) a day, depending on activity level and climate.
+What role does Vitamin C play in the body?|It supports the immune system and aids in the absorption of iron.
+What is generalized anxiety disorder (GAD)?|Severe, ongoing anxiety that interferes with daily activities.
+What are endorphins?|Hormones produced by the brain that act as natural painkillers and mood elevators.
+What is Cognitive Behavioral Therapy (CBT)?|A common type of talk therapy that helps you become aware of inaccurate or negative thinking.
+What is the difference between a psychologist and a psychiatrist?|A psychiatrist is a medical doctor who can prescribe medication; a psychologist primarily provides therapy and counseling.
+What characterizes clinical depression?|A persistent feeling of sadness and loss of interest that interferes with daily functioning.
+What is PTSD?|Post-Traumatic Stress Disorder, a mental health condition triggered by a terrifying event.
+Why is sleep important for mental health?|It allows the brain to process emotional information and is critical for cognitive function and emotional regulation.
+What is bipolar disorder?|A mental health condition that causes extreme mood swings that include emotional highs (mania) and lows (depression).
+What is mindfulness?|A mental state achieved by focusing one's awareness on the present moment, while calmly acknowledging and accepting one's feelings and thoughts.
+How does chronic stress affect the body?|It can lead to high blood pressure, heart disease, obesity, and diabetes.
+What does CPR stand for?|Cardiopulmonary Resuscitation.
+What is the universal sign for choking?|Hands clutched to the throat.
+How do you treat a first-degree burn?|Cool the burn with running water for several minutes and apply a soothing lotion like aloe vera.
+What is an AED?|Automated External Defibrillator, a portable device that checks the heart rhythm and can send an electric shock to the heart to try to restore a normal rhythm.
+What does the acronym FAST stand for when identifying a stroke?|Face drooping, Arm weakness, Speech difficulty, Time to call 911.
+How should you handle a severe bleeding wound?|Apply direct, continuous pressure with a clean cloth or bandage.
+What is anaphylaxis?|A severe, potentially life-threatening allergic reaction.
+What medication is immediately administered for anaphylaxis?|Epinephrine (commonly via an EpiPen).
+What is the first step in treating a suspected sprain?|RICE: Rest, Ice, Compression, Elevation.
+What should you do if someone is having a seizure?|Clear the area of hard objects, cushion their head, and turn them on their side; do not put anything in their mouth.
+What are antibiotics used for?|To treat bacterial infections (they are ineffective against viruses).
+What is the difference between brand-name and generic drugs?|Generic drugs have the same active ingredients and clinical benefits as brand-name drugs but are usually less expensive.
+What is a placebo?|An inactive substance or treatment designed to have no therapeutic value, used often in clinical trials as a control.
+What are NSAIDs?|Non-Steroidal Anti-Inflammatory Drugs, used to reduce pain, decrease fever, and prevent blood clots (e.g., ibuprofen).
+What is a diuretic?|A medication that promotes the increased production of urine, often used to treat high blood pressure.
+What does a bronchodilator do?|It opens up the airways (bronchi) in the lungs, commonly used for asthma.
+What is insulin?|A hormone (or a medication mimicking the hormone) that allows the body to use glucose for energy, crucial for managing diabetes.
+What is drug resistance?|When microbes evolve mechanisms that protect them from the effects of antimicrobials.
+What are statins used for?|To lower cholesterol levels in the blood.
+What is an anticoagulant?|A medication that helps prevent blood clots (blood thinners).
+What is a primary care physician (PCP)?|A doctor who provides both the first contact for a person with an undiagnosed health concern as well as continuing care of varied medical conditions.
+What is telemedicine?|The remote diagnosis and treatment of patients by means of telecommunications technology.
+What does HIPAA stand for?|Health Insurance Portability and Accountability Act, a US law designed to provide privacy standards to protect patients' medical records.
+What is an Electronic Health Record (EHR)?|A digital version of a patient's paper chart, containing medical and treatment histories.
+What is triage?|The assignment of degrees of urgency to wounds or illnesses to decide the order of treatment of a large number of patients or casualties.
+What is outpatient care?|Medical care or treatment that does not require an overnight stay in a hospital.
+What is the difference between Medicare and Medicaid in the US?|Medicare is a federal program primarily for people 65 or older; Medicaid is a state and federal program that provides health coverage if you have a very low income.
+What is palliative care?|Specialized medical care for people living with a serious illness, focused on providing relief from the symptoms and stress of the illness.
+What is a premium in health insurance?|The amount you pay for your health insurance every month.
+What is an insurance deductible?|The amount you pay out-of-pocket for covered health care services before your insurance plan starts to pay.
+What does an MRI stand for?|Magnetic Resonance Imaging, using strong magnetic fields and radio waves to generate images of the organs in the body.
+What is an EKG (or ECG)?|An electrocardiogram, which records the electrical signal from the heart to check for different heart conditions.
+What is a biopsy?|The removal of a small piece of tissue for laboratory examination to diagnose a disease.
+What is the difference between an X-ray and an ultrasound?|X-rays use electromagnetic radiation to view dense structures like bone; ultrasounds use high-frequency sound waves to view soft tissues and organs.
+What is a blood panel?|A laboratory test of a blood sample used to check for a variety of health markers, like cholesterol, blood sugar, and organ function.
+What does a ventilator do?|It helps a patient breathe by pumping oxygen into the lungs and removing carbon dioxide.
+What is an endoscopy?|A procedure where a flexible tube with a camera is inserted into the digestive tract to examine it.
+What is a lumbar puncture (spinal tap)?|A procedure to collect cerebrospinal fluid to diagnose infections or disorders of the central nervous system.
+What is dialysis?|A treatment that performs the function of the kidneys by filtering waste and excess fluid from the blood.
+What is a laparoscopy?|A surgical diagnostic procedure used to examine the organs inside the abdomen using a tiny camera, requiring only small incisions.
+How is Natural Language Processing (NLP) used in healthcare?|NLP is used to analyze unstructured clinical notes, extract patient data, and improve medical transcription and documentation efficiency.
+What role do Transformer models play in medical research?|Advanced deep learning architectures like Transformers are used to predict protein structures, analyze complex genomic data, and power intelligent medical chatbots.
+How does parallel computing benefit medical imaging?|It drastically reduces the processing time required to render high-resolution 3D MRI and CT scans by dividing the computational workload across multiple processors.
+What is computer-aided diagnosis (CAD)?|Systems that assist doctors in the interpretation of medical images by using algorithms to highlight suspicious areas, such as tumors.
+How are wearable devices impacting preventative care?|Smartwatches and fitness trackers continuously monitor vital signs like heart rate variability and oxygen saturation, providing early warning signs of health issues.
+What is the role of predictive analytics in hospital management?|It uses historical data and machine learning to forecast patient admission rates, optimize staff scheduling, and manage bed capacity.
+How does deep learning improve pathology?|Deep neural networks can scan digital tissue slides to detect cancer cells with high accuracy, often catching anomalies human eyes might miss.
+What are digital twins in healthcare?|Virtual models of a patient's physical body or organs, used to simulate how they might react to specific treatments or surgeries before they are performed.
+How is blockchain technology proposed to be used in healthcare?|To securely store and manage electronic health records, ensuring patient data privacy and interoperability between different hospital systems.
+What is robotic surgery?|Minimally invasive surgery performed by a surgeon controlling robotic arms via a computer console, allowing for greater precision and smaller incisions.

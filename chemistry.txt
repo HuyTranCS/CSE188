@@ -1,0 +1,95 @@
+What is chemistry?|The study of matter and the changes it undergoes.
+What is matter?|Anything that has mass and occupies space.
+What is an atom?|The smallest unit of an element that retains its properties.
+What is a molecule?|A group of atoms bonded together.
+What is an element?|A pure substance made of only one type of atom.
+What is a compound?|A substance formed when two or more elements chemically combine.
+What is a mixture?|A combination of substances that are not chemically bonded.
+What is a solution?|A homogeneous mixture of two or more substances.
+What is a solvent?|The substance that dissolves another substance.
+What is a solute?|The substance that is dissolved in a solvent.
+What is the periodic table?|A chart organizing elements by atomic number and properties.
+What is atomic number?|The number of protons in an atom.
+What is atomic mass?|The total mass of protons and neutrons in an atom.
+What is a proton?|A positively charged particle in the nucleus.
+What is a neutron?|A neutral particle in the nucleus.
+What is an electron?|A negatively charged particle orbiting the nucleus.
+What is an ion?|An atom or molecule with a net electric charge.
+What is a cation?|A positively charged ion.
+What is an anion?|A negatively charged ion.
+What is a chemical bond?|A force holding atoms together.
+What is an ionic bond?|A bond formed by transfer of electrons.
+What is a covalent bond?|A bond formed by sharing electrons.
+What is a metallic bond?|A bond between metal atoms with shared electrons.
+What is valence electron?|An electron in the outermost shell of an atom.
+What is electronegativity?|The ability of an atom to attract electrons.
+What is a chemical reaction?|A process where substances change into new substances.
+What is a reactant?|A starting substance in a chemical reaction.
+What is a product?|A substance formed in a chemical reaction.
+What is a balanced equation?|An equation with equal atoms on both sides.
+What is the law of conservation of mass?|Mass is neither created nor destroyed in a reaction.
+What is a catalyst?|A substance that speeds up a reaction without being consumed.
+What is activation energy?|The minimum energy required to start a reaction.
+What is an exothermic reaction?|A reaction that releases heat.
+What is an endothermic reaction?|A reaction that absorbs heat.
+What is pH?|A measure of acidity or basicity.
+What is an acid?|A substance that donates hydrogen ions.
+What is a base?|A substance that accepts hydrogen ions.
+What is a neutral substance?|A substance with a pH of 7.
+What is a salt?|A compound formed from an acid-base reaction.
+What is neutralization?|A reaction between acid and base producing salt and water.
+What is molarity?|The concentration of a solution in moles per liter.
+What is a mole?|A unit measuring amount of substance (6.022×10^23 particles).
+What is Avogadro's number?|The number of particles in one mole.
+What is a gas?|A state of matter with no fixed shape or volume.
+What is a liquid?|A state of matter with fixed volume but no fixed shape.
+What is a solid?|A state of matter with fixed shape and volume.
+What is plasma?|An ionized state of matter with free electrons.
+What is density?|Mass per unit volume.
+What is solubility?|The ability of a substance to dissolve.
+What is a precipitate?|A solid formed in a solution during a reaction.
+What is oxidation?|Loss of electrons in a reaction.
+What is reduction?|Gain of electrons in a reaction.
+What is redox reaction?|A reaction involving oxidation and reduction.
+What is electrolyte?|A substance that conducts electricity in solution.
+What is non-electrolyte?|A substance that does not conduct electricity in solution.
+What is chemical equilibrium?|A state where forward and reverse reactions occur equally.
+What is Le Chatelier's principle?|A system shifts to counteract changes in equilibrium.
+What is pressure?|Force per unit area.
+What is temperature?|A measure of average kinetic energy of particles.
+What is kinetic energy?|Energy of motion.
+What is potential energy?|Stored energy.
+What is bond energy?|Energy required to break a chemical bond.
+What is intermolecular force?|Forces between molecules.
+What is hydrogen bonding?|A strong attraction between hydrogen and electronegative atoms.
+What is van der Waals force?|Weak intermolecular forces.
+What is polarity?|Distribution of electrical charge in a molecule.
+What is a polar molecule?|A molecule with uneven charge distribution.
+What is a nonpolar molecule?|A molecule with even charge distribution.
+What is stoichiometry?|Calculation of quantities in chemical reactions.
+What is empirical formula?|The simplest ratio of elements in a compound.
+What is molecular formula?|The actual number of atoms in a molecule.
+What is structural formula?|A representation showing arrangement of atoms.
+What is isomer?|Compounds with same formula but different structures.
+What is hydrocarbon?|A compound made of hydrogen and carbon.
+What is an alkane?|A hydrocarbon with single bonds.
+What is an alkene?|A hydrocarbon with double bonds.
+What is an alkyne?|A hydrocarbon with triple bonds.
+What is functional group?|A group of atoms responsible for chemical properties.
+What is alcohol in chemistry?|An organic compound with an -OH group.
+What is carboxylic acid?|An organic compound with a -COOH group.
+What is polymer?|A large molecule made of repeating units.
+What is monomer?|A small unit that forms polymers.
+What is biodegradable?|Capable of being broken down naturally.
+What is corrosion?|Gradual destruction of metals by chemical reactions.
+What is rust?|Iron oxide formed when iron reacts with oxygen and water.
+What is electrolysis?|Using electricity to drive a chemical reaction.
+What is chromatography?|A method for separating mixtures.
+What is distillation?|A method to separate liquids based on boiling points.
+What is filtration?|Separating solids from liquids using a filter.
+What is titration?|A technique to determine concentration of a solution.
+What is buffer solution?|A solution that resists changes in pH.
+What is entropy?|Measure of disorder in a system.
+What is enthalpy?|Heat content of a system.
+What is thermodynamics?|Study of heat and energy changes.
+What is green chemistry?|Design of chemical processes to reduce environmental impact.

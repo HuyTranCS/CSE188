@@ -1,0 +1,97 @@
+What is biology?|The study of living organisms and life processes.
+What is a cell?|The basic structural and functional unit of life.
+What is the nucleus?|The control center of a cell that contains genetic material.
+What is DNA?|Deoxyribonucleic acid, the molecule that carries genetic information.
+What is RNA?|Ribonucleic acid, a molecule involved in protein synthesis.
+What is a chromosome?|A structure containing DNA and genes.
+What is a gene?|A unit of heredity that determines specific traits.
+What is cytoplasm?|The jelly-like substance inside a cell where organelles are found.
+What is a cell membrane?|A thin layer that surrounds the cell and controls what enters and leaves.
+What is a cell wall?|A rigid outer layer found in plant cells for support and protection.
+What is a mitochondrion?|The organelle that produces energy for the cell.
+What is a ribosome?|The organelle responsible for making proteins.
+What is the endoplasmic reticulum?|An organelle involved in protein and lipid production.
+What is the Golgi apparatus?|An organelle that modifies and packages proteins.
+What is a lysosome?|An organelle containing enzymes for digestion and waste removal.
+What is a vacuole?|A storage organelle for water, nutrients, and waste.
+What is chlorophyll?|The green pigment in plants used for photosynthesis.
+What is a chloroplast?|The organelle where photosynthesis occurs in plant cells.
+What is photosynthesis?|The process by which plants make food using sunlight, water, and carbon dioxide.
+What is cellular respiration?|The process of breaking down glucose to release energy.
+What is osmosis?|The movement of water through a semipermeable membrane.
+What is diffusion?|The movement of particles from high concentration to low concentration.
+What is homeostasis?|The maintenance of stable internal conditions in an organism.
+What is metabolism?|The set of chemical reactions in a living organism.
+What is an enzyme?|A protein that speeds up chemical reactions.
+What is a protein?|A molecule made of amino acids used for structure and function.
+What is a carbohydrate?|A molecule used mainly for energy.
+What is a lipid?|A molecule used for energy storage and cell membranes.
+What is an amino acid?|The building block of proteins.
+What is ATP?|Adenosine triphosphate, the main energy currency of the cell.
+What is mitosis?|Cell division that produces two identical daughter cells.
+What is meiosis?|Cell division that produces reproductive cells with half the chromosomes.
+What is a stem cell?|A cell that can develop into different types of cells.
+What is tissue?|A group of similar cells working together.
+What is an organ?|A structure made of different tissues performing a specific function.
+What is an organ system?|A group of organs working together.
+What is an organism?|An individual living thing.
+What is a species?|A group of organisms that can reproduce together.
+What is evolution?|The process of gradual change in living organisms over time.
+What is natural selection?|The process where organisms better adapted survive and reproduce.
+What is adaptation?|A trait that helps an organism survive in its environment.
+What is mutation?|A change in the DNA sequence.
+What is heredity?|The passing of traits from parents to offspring.
+What is a dominant trait?|A trait that appears when at least one dominant allele is present.
+What is a recessive trait?|A trait that appears only when two recessive alleles are present.
+What is an allele?|A different form of a gene.
+What is a genotype?|The genetic makeup of an organism.
+What is a phenotype?|The observable characteristics of an organism.
+What is fertilization?|The union of sperm and egg cells.
+What is reproduction?|The process of producing offspring.
+What is asexual reproduction?|Reproduction involving one parent and no fusion of gametes.
+What is sexual reproduction?|Reproduction involving two parents and fusion of gametes.
+What is a gamete?|A reproductive cell such as sperm or egg.
+What is a sperm cell?|The male reproductive cell.
+What is an egg cell?|The female reproductive cell.
+What is a zygote?|The cell formed after fertilization.
+What is a fetus?|A developing baby in the womb after the embryo stage.
+What is a hormone?|A chemical messenger in the body.
+What is insulin?|A hormone that regulates blood sugar levels.
+What is the circulatory system?|The body system that transports blood and nutrients.
+What is the heart?|The organ that pumps blood through the body.
+What is blood?|A fluid that carries oxygen, nutrients, and waste.
+What is an artery?|A blood vessel that carries blood away from the heart.
+What is a vein?|A blood vessel that carries blood toward the heart.
+What is a capillary?|A tiny blood vessel where exchange of materials occurs.
+What is the respiratory system?|The system responsible for breathing and gas exchange.
+What are lungs?|The organs where oxygen and carbon dioxide are exchanged.
+What is the diaphragm?|A muscle that helps with breathing.
+What is the digestive system?|The system that breaks down food and absorbs nutrients.
+What is the stomach?|An organ that digests food using acids and enzymes.
+What is the small intestine?|The organ where most nutrient absorption occurs.
+What is the large intestine?|The organ that absorbs water and forms waste.
+What is the nervous system?|The system that controls body activities and responses.
+What is the brain?|The organ that controls thoughts, memory, and body functions.
+What is the spinal cord?|The structure that carries signals between the brain and body.
+What is a neuron?|A nerve cell that transmits signals.
+What is the skeletal system?|The system of bones supporting the body.
+What is a bone?|A hard structure that supports and protects the body.
+What is the muscular system?|The system responsible for movement.
+What is a muscle?|A tissue that contracts to produce movement.
+What is the immune system?|The body system that fights infections and diseases.
+What is an antibody?|A protein that helps fight harmful invaders.
+What is a pathogen?|A microorganism that causes disease.
+What is a virus?|A tiny infectious agent that needs a host cell to reproduce.
+What is a bacterium?|A single-celled microorganism.
+What is a fungus?|An organism such as mold, yeast, or mushrooms.
+What is a parasite?|An organism that lives on or in another organism and causes harm.
+What is ecology?|The study of interactions between organisms and their environment.
+What is an ecosystem?|A community of organisms and their physical environment.
+What is a habitat?|The natural home of an organism.
+What is a food chain?|A sequence showing how energy passes from one organism to another.
+What is a producer?|An organism that makes its own food, like plants.
+What is a consumer?|An organism that gets energy by eating other organisms.
+What is a decomposer?|An organism that breaks down dead matter.
+What is biodiversity?|The variety of living organisms in an area.
+What is extinction?|The complete disappearance of a species.
+What is conservation?|The protection of natural resources and living organisms.

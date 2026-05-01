@@ -1,0 +1,99 @@
+What is education?|The process of acquiring knowledge, skills, values, and habits.
+What is formal education?|Structured learning that takes place in schools and institutions.
+What is informal education?|Learning that occurs outside formal settings through experience.
+What is non-formal education?|Organized learning outside the formal system.
+What is a curriculum?|A set of courses and content taught in a program.
+What is a syllabus?|An outline of topics covered in a course.
+What is a lesson plan?|A teacher’s guide for conducting a class.
+What is a classroom?|A place where teaching and learning occur.
+What is a teacher?|A person who helps others learn.
+What is a student?|A person who is learning.
+What is learning?|The process of gaining knowledge or skills.
+What is teaching?|The act of helping others learn.
+What is assessment?|The process of evaluating student learning.
+What is a test?|A tool used to measure knowledge or skills.
+What is an exam?|A formal assessment of knowledge.
+What is grading?|Assigning scores to student performance.
+What is GPA?|Grade Point Average, a measure of academic performance.
+What is homework?|Assignments given to students to complete outside class.
+What is lecture?|A method of teaching through spoken presentation.
+What is discussion?|An interactive exchange of ideas in a classroom.
+What is group work?|Students working together on a task.
+What is critical thinking?|Analyzing and evaluating information logically.
+What is problem-solving?|Finding solutions to difficult questions.
+What is literacy?|Ability to read and write.
+What is numeracy?|Ability to understand and work with numbers.
+What is primary education?|The first stage of formal education.
+What is secondary education?|The stage following primary education.
+What is higher education?|Education at colleges and universities.
+What is a degree?|An academic qualification awarded by a college or university.
+What is a diploma?|A certificate showing completion of a course.
+What is certification?|Official recognition of skills or knowledge.
+What is online learning?|Education delivered via the internet.
+What is e-learning?|Learning using electronic technologies.
+What is distance learning?|Education where students learn remotely.
+What is blended learning?|A mix of online and in-person learning.
+What is a MOOC?|A Massive Open Online Course.
+What is a scholarship?|Financial aid awarded for academic achievement.
+What is a grant?|Money given for education that does not need repayment.
+What is a student loan?|Money borrowed to pay for education.
+What is tuition?|The cost of attending a school or college.
+What is academic year?|The yearly period of school sessions.
+What is semester?|A half-year academic term.
+What is quarter system?|Academic year divided into four terms.
+What is attendance?|Presence of students in class.
+What is discipline in education?|Rules and behavior management in school.
+What is pedagogy?|The method and practice of teaching.
+What is andragogy?|The method of teaching adult learners.
+What is special education?|Education for students with special needs.
+What is inclusive education?|Teaching all students together regardless of differences.
+What is standardized test?|An exam administered and scored consistently.
+What is curriculum development?|The process of designing educational content.
+What is educational technology?|Use of technology in teaching and learning.
+What is a smart classroom?|A classroom using digital tools and technology.
+What is a textbook?|A book used as a standard for studying a subject.
+What is a library?|A place with resources for reading and research.
+What is research?|Systematic investigation to gain knowledge.
+What is plagiarism?|Using someone else's work without credit.
+What is citation?|Giving credit to sources used in work.
+What is academic integrity?|Honesty in academic work.
+What is peer review?|Evaluation of work by others in the same field.
+What is collaboration?|Working together to achieve a goal.
+What is independent study?|Learning conducted by a student alone.
+What is internship?|Work experience related to a field of study.
+What is apprenticeship?|Training under a skilled professional.
+What is vocational education?|Training for specific trades or careers.
+What is STEM education?|Education in science, technology, engineering, and math.
+What is liberal arts education?|Broad-based education in humanities and sciences.
+What is a major?|A student’s primary field of study.
+What is a minor?|A secondary field of study.
+What is elective course?|A course chosen by the student.
+What is core course?|A required course in a program.
+What is enrollment?|The process of signing up for classes.
+What is orientation?|An introduction for new students.
+What is graduation?|Completion of a course of study.
+What is commencement?|The ceremony celebrating graduation.
+What is transcript?|A record of a student’s academic performance.
+What is accreditation?|Official approval of an institution or program.
+What is faculty?|The teaching staff of an institution.
+What is administration?|The management of an educational institution.
+What is dean?|A person in charge of a college or department.
+What is principal?|The head of a school.
+What is classroom management?|Techniques to maintain an effective learning environment.
+What is motivation?|Encouragement to learn or achieve goals.
+What is feedback?|Information given to improve performance.
+What is mentoring?|Guidance provided by an experienced person.
+What is tutoring?|Extra help given to students.
+What is self-directed learning?|Learning initiated by the student.
+What is lifelong learning?|Continuous education throughout life.
+What is cognitive development?|Growth of thinking and understanding abilities.
+What is emotional intelligence?|Ability to understand and manage emotions.
+What is learning style?|Preferred way of learning.
+What is visual learning?|Learning through seeing images or diagrams.
+What is auditory learning?|Learning through listening.
+What is kinesthetic learning?|Learning through physical activity.
+What is classroom participation?|Active involvement in class activities.
+What is educational psychology?|Study of how people learn.
+What is academic success?|Achieving educational goals.
+What is dropout?|Leaving school before completion.
+What is retention rate?|Percentage of students who continue their studies.

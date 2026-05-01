@@ -1,0 +1,103 @@
+Hello|Hi, how can I help you today.
+What does CPU stand for?|Central Processing Unit.
+What does RAM stand for?|Random Access Memory.
+What does ROM stand for?|Read-Only Memory.
+What does GPU stand for?|Graphics Processing Unit.
+What does SSD stand for?|Solid State Drive.
+What does HDD stand for?|Hard Disk Drive.
+What does USB stand for?|Universal Serial Bus.
+What does HTML stand for?|HyperText Markup Language.
+What does CSS stand for?|Cascading Style Sheets.
+What does HTTP stand for?|HyperText Transfer Protocol.
+What does HTTPS stand for?|HyperText Transfer Protocol Secure.
+What does IP stand for in networking?|Internet Protocol.
+What does DNS stand for?|Domain Name System.
+What does URL stand for?|Uniform Resource Locator.
+What does VPN stand for?|Virtual Private Network.
+What does Wi-Fi stand for?|Wireless Fidelity.
+What does LAN stand for?|Local Area Network.
+What does WAN stand for?|Wide Area Network.
+What does OS stand for?|Operating System.
+What does GUI stand for?|Graphical User Interface.
+What does CLI stand for?|Command Line Interface.
+What does AI stand for?|Artificial Intelligence.
+What does ML stand for?|Machine Learning.
+What does IoT stand for?|Internet of Things.
+What does API stand for?|Application Programming Interface.
+What does DBMS stand for?|Database Management System.
+What does SQL stand for?|Structured Query Language.
+What does JSON stand for?|JavaScript Object Notation.
+What does XML stand for?|Extensible Markup Language.
+What does PDF stand for?|Portable Document Format.
+What does JPEG stand for?|Joint Photographic Experts Group.
+What does PNG stand for?|Portable Network Graphics.
+What does MP3 stand for?|MPEG Audio Layer III.
+What does MP4 stand for?|MPEG-4 Part 14.
+What does BIOS stand for?|Basic Input/Output System.
+What does POST mean in computers?|Power-On Self-Test.
+What is the brain of the computer?|The CPU.
+What is the main memory of a computer?|RAM.
+What device is used to input text?|A keyboard.
+What device is commonly used to point and click?|A mouse.
+What device displays visual output?|A monitor.
+What is software?|A set of programs and instructions for a computer.
+What is hardware?|The physical components of a computer.
+What is an operating system?|Software that manages computer hardware and software resources.
+What is Windows?|An operating system developed by Microsoft.
+What is Linux?|An open-source operating system.
+What is macOS?|The operating system used by Apple computers.
+What is a browser?|Software used to access websites on the internet.
+Name a popular web browser by Google.|Google Chrome.
+What is a search engine?|A tool used to find information on the internet.
+Name a popular search engine.|Google.
+What is cloud computing?|Using internet-based services for storage and processing.
+What is cybersecurity?|The protection of systems and data from digital attacks.
+What is phishing?|A scam to steal information by pretending to be trustworthy.
+What is malware?|Software designed to harm or exploit systems.
+What is a virus in computing?|A malicious program that spreads between computers.
+What is antivirus software?|Software used to detect and remove malware.
+What is a firewall?|A system that monitors and controls network traffic.
+What is encryption?|The process of converting data into a secure code.
+What is a password manager?|A tool that stores and manages passwords securely.
+What is two-factor authentication?|A security process requiring two forms of verification.
+What is a server?|A computer that provides services or resources to other computers.
+What is a client in networking?|A computer that requests services from a server.
+What is a database?|An organized collection of data.
+What is a spreadsheet?|Software used to organize and calculate data in tables.
+Name a popular spreadsheet software.|Microsoft Excel.
+What is word processing software?|Software used to create and edit text documents.
+Name a popular word processor.|Microsoft Word.
+What is presentation software?|Software used to create slide presentations.
+Name a popular presentation software.|Microsoft PowerPoint.
+What is coding?|Writing instructions for computers using programming languages.
+Name a popular programming language.|Python.
+What is C++?|A general-purpose programming language.
+What is Java?|A widely used object-oriented programming language.
+What is JavaScript?|A programming language mainly used for web development.
+What is Python known for?|Its simple syntax and versatility.
+What is debugging?|Finding and fixing errors in code.
+What is a bug in programming?|An error or flaw in software.
+What is an algorithm?|A step-by-step procedure to solve a problem.
+What is a flowchart?|A diagram representing steps in a process.
+What is source code?|The human-readable instructions written by programmers.
+What is compiling?|Translating source code into machine code.
+What is open-source software?|Software whose source code is freely available.
+What is version control?|A system for tracking changes in files and code.
+Name a popular version control system.|Git.
+What is GitHub?|A platform for hosting and managing code repositories.
+What is a repository in Git?|A storage space for project files and history.
+What is backup?|A copy of data stored for recovery purposes.
+What is data recovery?|The process of restoring lost or damaged data.
+What is bandwidth?|The maximum rate of data transfer over a network.
+What is latency?|The delay before data transfer begins.
+What is download speed?|The rate of receiving data from the internet.
+What is upload speed?|The rate of sending data to the internet.
+What is Bluetooth?|A wireless technology for short-range communication.
+What is NFC?|Near Field Communication technology for close-range data exchange.
+What is a QR code?|A machine-readable code storing information.
+What is augmented reality?|Technology that overlays digital content onto the real world.
+What is virtual reality?|A simulated digital environment experienced by users.
+What is blockchain?|A distributed digital ledger for recording transactions.
+What is cryptocurrency?|Digital currency using cryptography for security.
+Name a popular cryptocurrency.|Bitcoin.
+What is a smart device?|An electronic device connected to other devices or networks.
